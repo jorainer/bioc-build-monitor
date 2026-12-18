@@ -1,10 +1,21 @@
 # Bioconductor packages to monitor (one per line, '#' starts a comment)
+CompoundDb
 ensembldb
+MetaboAnnotation
+MetaboCoreUtils
+MsCoreUtils
+MsExperiment
+MsExperimentStash
+MsFeatures
+MsBackendMassIVE
+MsBackendMetaboLights
+MsBackendMetabolomicsWorkbench
+MsBackendMgf
+MsBackendMsp
+MsBackendSql
+MsStash
+RmzTabM
 Spectra
 SpectraStash
-MsStash
-MsExperimentStash
-MsExperiment
-CompoundDb
-MsBackendMetaboLights
-RmzTabM
+SpectriPy
+xcms
