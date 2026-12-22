@@ -271,3 +271,64 @@ run,run_time,branch,bioc_version,package,version,host,stage,status,first_seen,er
 5,2026-12-21 14:03:20,devel,3.25,MsBackendMetabolomicsWorkbench,1.1.0,kunpeng2,CHECK,TIMEOUT,2026-12-19,* checking for sufficient/correct file permissions ... OK
 5,2026-12-21 14:03:20,devel,3.25,MsExperimentStash,1.1.0,kunpeng2,CHECK,ERROR,2026-12-17,Error:
 5,2026-12-21 14:03:20,devel,3.25,MsExperimentStash,1.1.0,nebbiolo1,CHECK,ERROR,2026-12-17,Error: bfcupdate() failed
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,SpectraStash,1.0.0,nebbiolo2,CHECK,ERROR,2026-12-17,* checking examples ... ERROR
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,MsBackendMassIVE,1.0.0,nebbiolo2,CHECK,ERROR,2026-12-19,Error:
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,RmzTabM,1.0.4,nebbiolo2,BUILD,ERROR,2026-12-17,Error in `value[[3L]]()`:
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,MsExperimentStash,1.0.0,nebbiolo2,BUILD,ERROR,2026-12-18,Quitting from MsExperimentStash.Rmd:320-330 [read-mwb]
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,MsBackendMetaboLights,1.8.2,nebbiolo2,BUILD,ERROR,2026-12-17,Quitting from MsBackendMetaboLights.Rmd:161-168 [unnamed-chunk-10]
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,MsBackendMetabolomicsWorkbench,1.0.0,nebbiolo2,BUILD,ERROR,2026-12-19,Quitting from MsBackendMetabolomicsWorkbench.Rmd:188-194 [mwb_rest_request_json]
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,MsBackendMetabolomicsWorkbench,1.0.0,nebbiolo2,CHECK,ERROR,2026-12-19,Error:
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,MsExperimentStash,1.0.0,nebbiolo2,CHECK,ERROR,2026-12-17,Error: bfcupdate() failed
+6,2026-12-22 13:24:26,RELEASE_3_24,3.24,RmzTabM,1.0.0,nebbiolo2,CHECK,ERROR,2026-12-17,Error(s) in re-building vignettes:
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMassIVE,1.1.0,nebbiolo1,CHECK,ERROR,2026-12-19,Error:
+6,2026-12-22 13:24:26,devel,3.25,xcms,4.13.0,nebbiolo1,BUILD,ERROR,2026-12-19,Quitting from xcms-plotting-using-lcmsPlot.Rmd:104-106 [load-data]
+6,2026-12-22 13:24:26,devel,3.25,RmzTabM,1.1.4,nebbiolo1,BUILD,ERROR,2026-12-17,Error in `value[[3L]]()`:
+6,2026-12-22 13:24:26,devel,3.25,MsExperimentStash,1.1.0,nebbiolo1,BUILD,ERROR,2026-12-17,Quitting from MsExperimentStash.Rmd:112-121 [save-alabaster]
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetaboLights,1.9.2,nebbiolo1,BUILD,ERROR,2026-12-17,Quitting from MsBackendMetaboLights.Rmd:163-170 [unnamed-chunk-10]
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetabolomicsWorkbench,1.1.0,nebbiolo1,BUILD,ERROR,2026-12-19,Quitting from MsBackendMetabolomicsWorkbench.Rmd:188-194 [mwb_rest_request_json]
+6,2026-12-22 13:24:26,devel,3.25,MsCoreUtils,1.27.0,kjohnson3,BUILD BIN,ERROR,2026-12-19,ERROR: R installation problem: File /Library/Frameworks/R.framework/Versions/4.7/Resources/lib/libgcc_s.1.1.dylib not found!
+6,2026-12-22 13:24:26,devel,3.25,MsCoreUtils,1.27.0,kjohnson3,CHECK,ERROR,2026-12-19,* checking package dependencies ... ERROR
+6,2026-12-22 13:24:26,devel,3.25,MetaboCoreUtils,1.23.0,kjohnson3,CHECK,ERROR,2026-12-19,* checking package dependencies ... ERROR
+6,2026-12-22 13:24:26,devel,3.25,xcms,4.13.0,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘MSnbase’, ‘MsExperiment’, ‘Spectra’, ‘data.table’, ‘Chromatograms’ are not available for package ‘xcms’"
+6,2026-12-22 13:24:26,devel,3.25,Spectra,1.25.2,kjohnson3,BUILD,ERROR,2026-12-17,ERROR: dependency ‘data.table’ is not available for package ‘Spectra’
+6,2026-12-22 13:24:26,devel,3.25,SpectraStash,1.1.1,kjohnson3,BUILD,ERROR,2026-12-17,ERROR: dependency ‘Spectra’ is not available for package ‘SpectraStash’
+6,2026-12-22 13:24:26,devel,3.25,SpectriPy,1.5.1,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘SpectriPy’"
+6,2026-12-22 13:24:26,devel,3.25,RmzTabM,1.1.4,kjohnson3,BUILD,ERROR,2026-12-17,ERROR: dependency ‘data.table’ is not available for package ‘RmzTabM’
+6,2026-12-22 13:24:26,devel,3.25,MsStash,1.1.1,kjohnson3,BUILD,ERROR,2026-12-17,Quitting from MsStash.Rmd:377-382 [unnamed-chunk-19]
+6,2026-12-22 13:24:26,devel,3.25,MsExperimentStash,1.1.0,kjohnson3,BUILD,ERROR,2026-12-17,"ERROR: dependencies ‘MsExperiment’, ‘Spectra’ are not available for package ‘MsExperimentStash’"
+6,2026-12-22 13:24:26,devel,3.25,MsExperiment,1.17.2,kjohnson3,BUILD,ERROR,2026-12-17,"ERROR: dependencies ‘Spectra’, ‘QFeatures’ are not available for package ‘MsExperiment’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendSql,1.15.0,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘MsBackendSql’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMsp,1.19.0,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘MsBackendMsp’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetabolomicsWorkbench,1.1.0,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘archive’ are not available for package ‘MsBackendMetabolomicsWorkbench’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMgf,1.23.0,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘MsBackendMgf’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMassIVE,1.1.0,kjohnson3,BUILD,ERROR,2026-12-19,ERROR: dependency ‘Spectra’ is not available for package ‘MsBackendMassIVE’
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetaboLights,1.9.2,kjohnson3,BUILD,ERROR,2026-12-17,ERROR: dependency ‘Spectra’ is not available for package ‘MsBackendMetaboLights’
+6,2026-12-22 13:24:26,devel,3.25,MetaboAnnotation,1.19.0,kjohnson3,BUILD,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘QFeatures’, ‘CompoundDb’ are not available for package ‘MetaboAnnotation’"
+6,2026-12-22 13:24:26,devel,3.25,ensembldb,2.39.0,kjohnson3,BUILD,ERROR,2026-12-17,Quitting from coordinate-mapping-use-cases.Rmd:162-182 [olig-plot]
+6,2026-12-22 13:24:26,devel,3.25,CompoundDb,1.19.0,kjohnson3,BUILD,ERROR,2026-12-17,"ERROR: dependencies ‘ChemmineR’, ‘Spectra’, ‘data.table’ are not available for package ‘CompoundDb’"
+6,2026-12-22 13:24:26,devel,3.25,RmzTabM,1.1.4,kjohnson3,INSTALL,ERROR,2026-12-17,ERROR: dependency ‘data.table’ is not available for package ‘RmzTabM’
+6,2026-12-22 13:24:26,devel,3.25,MetaboAnnotation,1.19.0,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘QFeatures’, ‘CompoundDb’ are not available for package ‘MetaboAnnotation’"
+6,2026-12-22 13:24:26,devel,3.25,xcms,4.13.0,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘MSnbase’, ‘MsExperiment’, ‘Spectra’, ‘data.table’, ‘Chromatograms’ are not available for package ‘xcms’"
+6,2026-12-22 13:24:26,devel,3.25,MsExperiment,1.17.2,kjohnson3,INSTALL,ERROR,2026-12-17,"ERROR: dependencies ‘Spectra’, ‘QFeatures’ are not available for package ‘MsExperiment’"
+6,2026-12-22 13:24:26,devel,3.25,MsExperimentStash,1.1.0,kjohnson3,INSTALL,ERROR,2026-12-17,"ERROR: dependencies ‘MsExperiment’, ‘Spectra’ are not available for package ‘MsExperimentStash’"
+6,2026-12-22 13:24:26,devel,3.25,CompoundDb,1.19.0,kjohnson3,INSTALL,ERROR,2026-12-17,"ERROR: dependencies ‘ChemmineR’, ‘Spectra’, ‘data.table’ are not available for package ‘CompoundDb’"
+6,2026-12-22 13:24:26,devel,3.25,SpectraStash,1.1.1,kjohnson3,INSTALL,ERROR,2026-12-17,ERROR: dependency ‘Spectra’ is not available for package ‘SpectraStash’
+6,2026-12-22 13:24:26,devel,3.25,SpectriPy,1.5.1,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘SpectriPy’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMassIVE,1.1.0,kjohnson3,INSTALL,ERROR,2026-12-19,ERROR: dependency ‘Spectra’ is not available for package ‘MsBackendMassIVE’
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMgf,1.23.0,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘MsBackendMgf’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetabolomicsWorkbench,1.1.0,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘archive’ are not available for package ‘MsBackendMetabolomicsWorkbench’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMsp,1.19.0,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘MsBackendMsp’"
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetaboLights,1.9.2,kjohnson3,INSTALL,ERROR,2026-12-17,ERROR: dependency ‘Spectra’ is not available for package ‘MsBackendMetaboLights’
+6,2026-12-22 13:24:26,devel,3.25,MsBackendSql,1.15.0,kjohnson3,INSTALL,ERROR,2026-12-19,"ERROR: dependencies ‘Spectra’, ‘data.table’ are not available for package ‘MsBackendSql’"
+6,2026-12-22 13:24:26,devel,3.25,Spectra,1.25.2,kjohnson3,INSTALL,ERROR,2026-12-17,ERROR: dependency ‘data.table’ is not available for package ‘Spectra’
+6,2026-12-22 13:24:26,devel,3.25,Spectra,1.25.2,kunpeng2,CHECK,ERROR,2026-12-17,* checking tests ...
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMassIVE,1.1.0,kunpeng2,CHECK,ERROR,2026-12-19,* checking examples ... ERROR
+6,2026-12-22 13:24:26,devel,3.25,xcms,4.13.0,kunpeng2,BUILD,ERROR,2026-12-19,Quitting from xcms-plotting-using-lcmsPlot.Rmd:104-106 [load-data]
+6,2026-12-22 13:24:26,devel,3.25,RmzTabM,1.1.4,kunpeng2,BUILD,ERROR,2026-12-19,Error in `value[[3L]]()`:
+6,2026-12-22 13:24:26,devel,3.25,MsExperiment,1.17.2,kunpeng2,BUILD,ERROR,2026-12-19,Quitting from MsExperiment.Rmd:79-84 [px]
+6,2026-12-22 13:24:26,devel,3.25,MsExperimentStash,1.1.0,kunpeng2,BUILD,ERROR,2026-12-19,Quitting from MsExperimentStash.Rmd:112-121 [save-alabaster]
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetabolomicsWorkbench,1.1.0,kunpeng2,BUILD,ERROR,2026-12-19,Quitting from MsBackendMetabolomicsWorkbench.Rmd:64-70 [mwb_list_files]
+6,2026-12-22 13:24:26,devel,3.25,ensembldb,2.39.0,kunpeng2,BUILD,ERROR,2026-12-17,Quitting from coordinate-mapping.Rmd:615-619 [pkp2-variant-pos-validate]
+6,2026-12-22 13:24:26,devel,3.25,MsBackendMetabolomicsWorkbench,1.1.0,kunpeng2,CHECK,TIMEOUT,2026-12-19,* checking for sufficient/correct file permissions ... OK
+6,2026-12-22 13:24:26,devel,3.25,MsExperimentStash,1.1.0,kunpeng2,CHECK,ERROR,2026-12-17,Error:
+6,2026-12-22 13:24:26,devel,3.25,MsExperimentStash,1.1.0,nebbiolo1,CHECK,ERROR,2026-12-17,Error: bfcupdate() failed
