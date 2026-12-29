@@ -11,3 +11,4 @@ run,run_time,n_errors,n_new,n_fixed,run_url
 10,2026-12-26 12:20:01,50,3,5,https://github.com/jorainer/bioc-build-monitor/actions/runs/51946636440
 11,2026-12-27 12:34:30,49,1,2,https://github.com/jorainer/bioc-build-monitor/actions/runs/52109063626
 12,2026-12-28 15:25:58,49,0,0,https://github.com/jorainer/bioc-build-monitor/actions/runs/52325413591
+13,2026-12-29 14:28:28,50,2,1,https://github.com/jorainer/bioc-build-monitor/actions/runs/52541040990
